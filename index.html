@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang='en' data-theme="dark">
+<head>
+  <meta charset='utf-8'>
+  <title>Rahul R — Links</title>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <meta name='description' content='All my important links in one place: LinkedIn, GitHub, and featured projects.'>
+  <style>
+    :root{
+      --bg: #0b0f1a; --bg-2:#0f1524; --text:#e8edf7; --muted:#b8c2d9;
+      --card: rgba(255,255,255,.06); --border: rgba(255,255,255,.12);
+      --accent:#5aa9ff; --accent-2:#7ed957; --radius:16px;
+      --shadow:0 10px 35px rgba(0,0,0,.35);
+    }
+    [data-theme='light']{
+      --bg:#f6f8ff; --bg-2:#eef2ff; --text:#101526; --muted:#495770;
+      --card: rgba(0,0,0,.04); --border: rgba(0,0,0,.08);
+      --shadow:0 10px 35px rgba(10,25,60,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font:16px/1.6 system-ui, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 10% -10%, #20305b 0%, transparent 60%),
+        radial-gradient(1000px 700px at 110% 10%, #2b1e57 0%, transparent 60%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+      min-height:100dvh; display:flex; align-items:center; justify-content:center; padding:28px 16px 52px;
+      animation:fade .8s ease;
+    }
+    @keyframes fade{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:translateY(0)}}
+    .wrap{width:100%; max-width:620px}
+    .card{background:var(--card); border:1px solid var(--border); backdrop-filter:blur(8px); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px}
+
+    /* Header banner */
+    .banner{
+      background: url('assets/cover.jpg') center/cover no-repeat, linear-gradient(135deg, #102040, #0b0f1a);
+      border:1px solid var(--border);
+      border-radius:18px; padding:32px 22px; margin-bottom:18px; position:relative; overflow:hidden;
+    }
+    .banner h1{margin:0; font-size:1.6rem}
+    .banner p{margin:6px 0 0; color:var(--muted)}
+
+    /* Links */
+    .links{margin-top:16px}
+    .link{
+      display:flex; align-items:center; gap:12px; text-decoration:none; color:white;
+      padding:16px; margin:12px 0; border-radius:12px; font-size:18px;
+      background: linear-gradient(135deg, #4e9cff, #7dd3fc);
+      box-shadow:0 4px 12px rgba(0,0,0,.25); border:1px solid #ffffff30;
+      transition:.25s ease;
+    }
+    .link:hover{transform:translateY(-3px); box-shadow:0 8px 22px rgba(0,0,0,.35)}
+    .icon{width:22px; height:22px; display:grid; place-items:center}
+    .chev{margin-left:auto; opacity:.8}
+
+    /* Social row */
+    .social{display:flex; justify-content:center; gap:18px; margin:20px 0}
+    .social a{
+      width:42px; height:42px; display:grid; place-items:center; border-radius:999px;
+      background:rgba(255,255,255,.08); border:1px solid var(--border); color:var(--text);
+      text-decoration:none; transition:.2s ease;
+    }
+    .social a:hover{ transform: translateY(-2px); background: rgba(255,255,255,.16) }
+
+    /* Theme toggle */
+    #themeToggle{ position:fixed; top:16px; right:16px; padding:10px 14px; border-radius:8px; background:#ffffff10; border:1px solid #ffffff30; color:var(--text); backdrop-filter:blur(6px); cursor:pointer; }
+
+    .footer{text-align:center; color:var(--muted); font-size:.9rem; margin-top:14px}
+  </style>
+</head>
+<body>
+  <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+  <main class='wrap'>
+    <!-- Header card -->
+    <div class='banner'>
+      <h1>Rahul R</h1>
+      <p>Data Operations • Automation • WinSCP • Batch</p>
+    </div>
+
+    <section class='card'>
+      <!-- Social row -->
+      <div class="social" aria-label="social links">
+        <a href='https://www.linkedin.com/in/rahul-r-186a4b73/' target='_blank' rel='noopener' title='LinkedIn'>💼</a>
+        <a href='https://github.com/rahulr-1207' target='_blank' rel='noopener' title='GitHub'>🐙</a>
+        <a href='https://github.com/rahulr-1207/sftp-ftp-sync-template' target='_blank' rel='noopener' title='Project'>📂</a>
+        <a href='mailto:#' title='Email'>✉️</a>
+      </div>
+
+      <!-- Main links -->
+      <div class='links' role='list'>
+        <a class='link' href='https://www.linkedin.com/in/rahul-r-186a4b73/' target='_blank' rel='noopener'>
+          <span class='icon'>🔗</span><span>LinkedIn</span><span class='chev'>➜</span>
+        </a>
+        <a class='link' href='https://github.com/rahulr-1207' target='_blank' rel='noopener'>
+          <span class='icon'>💻</span><span>GitHub Profile</span><span class='chev'>➜</span>
+        </a>
+        <a class='link' href='https://github.com/rahulr-1207/sftp-ftp-sync-template' target='_blank' rel='noopener'>
+          <span class='icon'>📂</span><span>Automation Project (WinSCP SFTP→FTP)</span><span class='chev'>➜</span>
+        </a>
+        <a class='link' href='#' target='_blank' rel='noopener'>
+          <span class='icon'>🌐</span><span>Portfolio / Resume</span><span class='chev'>➜</span>
+        </a>
+      </div>
+    </section>
+
+    <p class='footer'>© <span id='y'></span> Rahul R • Made with ♥</p>
+  </main>
+
+  <script>
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+    // Theme toggle
+    (function(){
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      let dark = true;
+      btn.addEventListener('click', ()=>{
+        dark = !dark; root.setAttribute('data-theme', dark ? 'dark' : 'light');
+        btn.textContent = dark ? '🌙' : '☀️';
+      });
+    })();
+  </script>
+</body>
+</html>
